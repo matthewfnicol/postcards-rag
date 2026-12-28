@@ -1,10 +1,11 @@
 # Remove orphaned images not referenced in the manifest.
 # Script will download batches and stop processing once it hit its counts.
+#
+# Usage:
+#   uv run 01_cleanup.py
 
 import json
 from pathlib import Path
-from PIL import Image
-
 
 BACKEND_ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_DIR = BACKEND_ROOT / "data" / "postcards"

@@ -1,3 +1,12 @@
+# Download and ingest postcards from the Library of Congress into local storage and manifest.
+#
+# Prequisites:
+#    backend directory: uv init --package --python 3.14
+#    scripts directory: uv add --group scripts httpx pillow pydantic
+#
+# Usage:
+#   uv run 00_ingest_postcards.py
+
 import asyncio
 import io
 import json

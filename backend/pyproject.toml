@@ -7,7 +7,10 @@ authors = [
     { name = "Matt Nicol", email = "mnicol@cccctech.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "protobuf>=7.37.1",
+    "sentencepiece>=0.2.3",
+]
 
 [project.scripts]
 backend = "backend:main"
@@ -19,6 +22,11 @@ build-backend = "uv_build"
 [dependency-groups]
 scripts = [
     "httpx>=0.29.0",
+    "pgvector>=0.5.1",
     "pillow>=13.0.0",
+    "psycopg[binary]>=3.3.11",
     "pydantic>=2.14.4",
+    "sqlalchemy>=2.1.10",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
 ]
