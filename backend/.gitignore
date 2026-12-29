@@ -11,3 +11,7 @@ wheels/
 
 # Data directory - where postcards and manifest are stored.
 data/
+
+#Skills
+.agents/
+.claude/
